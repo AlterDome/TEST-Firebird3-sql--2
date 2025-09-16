@@ -11,7 +11,7 @@
 ###  1 
 function aa() {
 echo " "
-echo " 1 - Установить firebird и sql в Debian 12 "
+echo " 1 - Установить firebird и sql в Debian 13 "
 
 apt-get check
 apt-get install firebird3.0-server-core \
